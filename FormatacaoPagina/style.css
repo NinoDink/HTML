@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 5%;
+    background-color: #fffbf0;
+}
+
+header {
+    text-align: center;
+}
+header p {
+    font-weight: bolder;
+    font-size: small;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.bloco {
+    margin-left: 30%;
+    margin-right: 30%;
+    background-color: #53161d;
+    color: #fffbf0;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bloco p {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
