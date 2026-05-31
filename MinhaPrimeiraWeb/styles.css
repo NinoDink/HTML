@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #252330;
+    margin: 15%;
+    color: white;
+    text-align: center;
+}
+
+.main {
+    background-color: #fbf9e4;
+    padding: 5px;
+    color: black;
+    border-radius: 25px;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+.flex {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
