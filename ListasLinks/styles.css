@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffbf0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #53161d;
+    padding: 20px;
+    text-align: center;
+    color:white;
+}
+
+header a {
+    color: white;
+    text-decoration: none;   
+}
+
+header p {
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+}
+
+.topicos {
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+}
