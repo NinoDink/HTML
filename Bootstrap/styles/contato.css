@@ -1,0 +1,23 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+p {
+    margin-top: -20px;
+    margin-bottom: 50px;
+}
+
+#button {
+    background-color: #000 !important;
+    color: #ffffff !important;
+}
+
+#button:hover {
+    background-color: #ffffff !important;
+    color: #000 !important;
+    transition: all 200ms ease;
+} 
