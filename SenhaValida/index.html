@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senha Válida</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .error {
+            color: red;
+            font-size: 0.95rem;
+            margin: 0 0 8px;
+            min-height: 1.2rem;
+        }
+
+        input.invalid {
+            border: 2px solid red;
+        }
+
+        fieldset {
+            margin-top: 16px;
+            padding: 12px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h2>Nome</h2>
+    <input type="text" id="name" placeholder="Digite seu nome">
+
+    <h2>Senha</h2>
+    <p id="senhaError" class="error" aria-live="polite"></p>
+    <input type="password" id="senhaInput" placeholder="Digite sua senha">
+    <button type="button" id="senhaMostrar">Mostrar/Ocultar</button>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="estudante">
+        Sou Estudante
+    </label>
+
+    <fieldset id="estudanteFieldset" hidden disabled>
+        <legend>Dados de estudante</legend>
+
+        <label for="curso">Curso:</label>
+        <input type="text" id="curso" placeholder="Digite seu curso">
+
+        <br><br>
+
+        <label for="instituicao">Instituição:</label>
+        <input type="text" id="instituicao" placeholder="Digite sua instituição">
+
+        <br><br>
+
+        <label for="periodo">Período:</label>
+        <input type="date" id="periodo">
+
+        <label>a</label>
+
+        <input type="date" id="periodo2">
+    </fieldset>
+    
+    <script src="./script.js"></script>
+</body>
+</html>
